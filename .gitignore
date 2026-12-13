@@ -1,4 +1,26 @@
-# Nim
+# Default: ignore all dotfiles and dotdirectories
+.*
+
+# Explicit dotfile opt-ins (tracked template standards & fixture sentinels)
+!.gitignore
+!.editorconfig
+!.envrc
+!.pre-commit-config.yaml
+!.copier-answers.yml
+!.github/
+!.momus.yaml
+!.keep
+
+# Swarm ceremony and transient files
+garden.toml
+garden-swarm.json
+garden-prompts.md
+implementation_plan.md
+understanding.md
+audit_report.md
+adversarial_code_review_plan.md
+
+# Build caches & binaries
 nimcache/
 *.nim.c
 *.nim.o
@@ -11,6 +33,8 @@ nimblecache/
 .nimble/
 htmldocs/
 site/
+*.swp
+justfile.local
 
 # Compiled test binaries (tests/ has binaries without .nim extension
 # next to their .nim sources; protect .nim sources and subdirectories)
@@ -31,5 +55,3 @@ tests/**/test_*
 # IDE
 .vscode/
 .idea/
-*.swp
-justfile.local

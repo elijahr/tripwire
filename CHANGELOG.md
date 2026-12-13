@@ -6,6 +6,14 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Updated Polyform project template from `v0.2.2` to `v0.8.1` (bounded test
+  suite runner with portable fallback, cross-workspace `ccache` +
+  `-ffile-prefix-map` support, isolated `nimcache` paths, Nimony 3.0 CI/just
+  compatibility check, repository rulesets, and updated onboarding/template
+  sync tooling).
+
 ## [0.0.2] - 2026-04-28
 
 v0.0.2. Validated against the seven-cell internal matrix and one

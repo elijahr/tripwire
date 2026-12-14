@@ -8,6 +8,10 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Changed
 
+- Updated Polyform project template from `v0.8.1` to `v0.9.0` (Renovate-only
+  dependency automation with `rangeStrategy: "update-lockfile"`, grouped Nimble /
+  GitHub Actions / dev dependency rules, `renovate-verify.yml` CI workflow, and
+  removal of `.github/dependabot.yml` and `dependabot-verify.yml`).
 - Updated Polyform project template from `v0.2.2` to `v0.8.1` (bounded test
   suite runner with portable fallback, cross-workspace `ccache` +
   `-ffile-prefix-map` support, isolated `nimcache` paths, Nimony 3.0 CI/just
